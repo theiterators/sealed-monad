@@ -15,9 +15,20 @@ const projectGitHubUrl = 'https://github.com/theiterators/sealed-monad';
 const config = {
   title: 'Sealed Monad Documentation',
   tagline: 'Scala library for elegant, business logic-oriented error handling with clean, linear code flow',
-  url: 'https://theiterators.github.io',
-  baseUrl: '/sealed-monad/',
+  url: 'https://www.iteratorshq.com',
+  baseUrl: '/open-source/sealed-monad/docs/',
   trailingSlash: false,
+  // The site is built for www.iteratorshq.com/open-source/sealed-monad/docs/ and hosted on GitHub
+  // Pages, which iteratorshq.com reads from. A visitor who opens the github.io address directly is
+  // sent to the same page on iteratorshq.com.
+  headTags: [
+    {
+      tagName: 'script',
+      attributes: {},
+      innerHTML:
+        "if (location.hostname.endsWith('github.io')) { location.replace('https://www.iteratorshq.com/open-source/sealed-monad/docs/' + location.pathname.replace(/^\\/sealed-monad\\/?/, '') + location.search + location.hash); }",
+    },
+  ],
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.ico',
@@ -63,6 +74,11 @@ const config = {
             label: 'Documentation',
           },
           {
+            href: 'https://www.iteratorshq.com/open-source/',
+            label: 'Iterators open source',
+            position: 'right',
+          },
+          {
             href: projectGitHubUrl,
             label: 'GitHub',
             position: 'right',
@@ -95,6 +111,19 @@ const config = {
                 label: 'GitHub',
                 href: projectGitHubUrl,
               }
+            ],
+          },
+          {
+            title: 'Iterators',
+            items: [
+              {
+                label: 'Iterators open source',
+                href: 'https://www.iteratorshq.com/open-source/',
+              },
+              {
+                label: 'Work with Iterators',
+                href: 'https://www.iteratorshq.com/contact/',
+              },
             ],
           },
         ],
