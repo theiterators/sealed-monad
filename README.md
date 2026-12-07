@@ -70,14 +70,14 @@ For more detailed installation instructions and examples, see the [Installation 
 
 ## Documentation
 
-- [Motivations & Core Concepts](https://theiterators.github.io/sealed-monad/motivations)
-- [Installation Guide](https://theiterators.github.io/sealed-monad/installation)
-- [Practical Use Cases](https://theiterators.github.io/sealed-monad/usecases)
-- [API Reference](https://theiterators.github.io/sealed-monad/api-reference)
-- [Best Practices](https://theiterators.github.io/sealed-monad/best-practices)
-- [Comparison with Other Approaches](https://theiterators.github.io/sealed-monad/comparison)
-- [Migration Guide](https://theiterators.github.io/sealed-monad/migration-guide)
-- [FAQ](https://theiterators.github.io/sealed-monad/faq)
+- [Motivations & Core Concepts](https://www.iteratorshq.com/open-source/sealed-monad/docs/motivations)
+- [Installation Guide](https://www.iteratorshq.com/open-source/sealed-monad/docs/installation)
+- [Practical Use Cases](https://www.iteratorshq.com/open-source/sealed-monad/docs/usecases)
+- [API Reference](https://www.iteratorshq.com/open-source/sealed-monad/docs/api-reference)
+- [Best Practices](https://www.iteratorshq.com/open-source/sealed-monad/docs/best-practices)
+- [Comparison with Other Approaches](https://www.iteratorshq.com/open-source/sealed-monad/docs/comparison)
+- [Migration Guide](https://www.iteratorshq.com/open-source/sealed-monad/docs/migration-guide)
+- [FAQ](https://www.iteratorshq.com/open-source/sealed-monad/docs/faq)
 
 ## License
 
