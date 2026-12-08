@@ -2,6 +2,7 @@
 slug: /
 sidebar_position: 1
 title: Introduction to Sealed Monad
+description: Sealed Monad is a Scala library for business logic with many outcomes, written as one linear for-comprehension.
 ---
 
 # Introduction to Sealed Monad
