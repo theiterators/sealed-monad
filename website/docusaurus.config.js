@@ -61,6 +61,15 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: 'img/social-card.png',
+      metadata: [
+        {property: 'og:type', content: 'website'},
+        {property: 'og:site_name', content: 'Sealed Monad'},
+        {property: 'og:image:width', content: '1280'},
+        {property: 'og:image:height', content: '640'},
+        {property: 'og:image:alt', content: 'Sealed Monad by Iterators. Business logic with many outcomes, read top to bottom.'},
+        {name: 'twitter:image:alt', content: 'Sealed Monad by Iterators. Business logic with many outcomes, read top to bottom.'},
+        {name: 'twitter:site', content: '@iteratorshq'},
+      ],
       navbar: {
         title: navbarTitle,
         logo: {
